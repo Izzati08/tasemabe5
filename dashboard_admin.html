@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Admin - Koperasi Tasemabe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <img src="images/logo.png" alt="Logo Koperasi Tasemabe" class="logo" />
+      <h1>Dashboard Admin</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <nav id="mobileMenu" class="hidden">
+      <ul>
+        <li><a href="/">Beranda</a></li>
+        <li><a href="/dashboard.html">Dashboard Anggota</a></li>
+        <li><a href="/dashboard_admin.html">Dashboard Admin</a></li>
+        <li><a href="/login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Statistik Koperasi</h2>
+      <div class="card">
+        <p><strong>Total Anggota:</strong> 120</p>
+        <p><strong>Simpanan Aktif:</strong> Rp 250.000.000</p>
+        <p><strong>Pinjaman Berjalan:</strong> Rp 75.000.000</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Menu Admin</h2>
+      <button onclick="alert('Fitur tambah anggota belum tersedia')">Tambah Anggota</button>
+      <button onclick="alert('Fitur laporan belum tersedia')">Lihat Laporan</button>
+      <button onclick="alert('Fitur backup belum tersedia')">Backup Data</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Koperasi Tasemabe</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

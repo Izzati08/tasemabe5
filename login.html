@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Koperasi Tasemabe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <img src="images/logo.png" alt="Logo Koperasi Tasemabe" class="logo" />
+      <h1>Login Anggota</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <nav id="mobileMenu" class="hidden">
+      <ul>
+        <li><a href="/">Beranda</a></li>
+        <li><a href="/dashboard.html">Dashboard</a></li>
+        <li><a href="/login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Masuk ke Akun Anda</h2>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="No. Anggota / Username" required /><br /><br />
+        <input type="password" id="password" placeholder="Kata Sandi" required /><br /><br />
+        <button type="submit">Login</button>
+      </form>
+      <div id="loginMessage" style="margin-top:15px; color:red;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Koperasi Tasemabe</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
